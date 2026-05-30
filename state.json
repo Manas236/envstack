@@ -1,0 +1,64 @@
+{
+  "version": 8,
+  "files": {
+    "cli.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "core.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "profile_manager.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "shell_output.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "utils.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "profile_parser.py": {
+      "name": "profile_parser.py",
+      "module": "profile",
+      "status": "skipped",
+      "dependencies": [
+        "utils.py"
+      ],
+      "failures": 2
+    },
+    "config_manager.py": {
+      "name": "config_manager.py",
+      "module": "core",
+      "status": "completed",
+      "dependencies": [
+        "utils.py"
+      ],
+      "failures": 1
+    },
+    "profile_serializer.py": {
+      "name": "profile_serializer.py",
+      "module": "profile",
+      "status": "completed",
+      "dependencies": [
+        "utils.py",
+        "profile_parser.py"
+      ],
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-05-30T16:55:26.180222"
+}
